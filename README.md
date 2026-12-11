@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/Ikraam-Rasheed/vflow/releases/latest/download/Vflow.dmg"><img src="https://img.shields.io/badge/Download_for_Mac-Vflow.dmg-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download Vflow for Mac"></a>
+  <a href="https://www.neonrev.com/products/vflow"><img src="https://img.shields.io/badge/Website-neonrev.com-6d4aff?style=for-the-badge" alt="Vflow website"></a>
 </p>
 
 <p align="center">
@@ -108,4 +109,4 @@ Speech is turned into text on your Mac, and audio never leaves it. Your text, hi
 
 **Found a bug or want a feature?** [Open an issue](https://github.com/Ikraam-Rasheed/vflow/issues).
 
-<p align="center"><sub>Made by <a href="https://www.neonrev.com">Neonrev</a>. Your voice is yours.</sub></p>
+<p align="center"><sub><a href="https://www.neonrev.com/products/vflow">neonrev.com/products/vflow</a> · Made by <a href="https://www.neonrev.com">Neonrev</a>. Your voice is yours.</sub></p>
