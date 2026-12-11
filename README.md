@@ -101,7 +101,7 @@ Speech is turned into text on your Mac, and audio never leaves it. Your text, hi
 
 ## ❓ FAQ
 
-**Does it need the internet?** Only to download it, get updates and activate a license. Everything else runs offline.
+**Does it need the internet?** Only to download it, get updates. Everything else runs offline.
 
 **fn opens the emoji picker or Apple Dictation.** In System Settings → Keyboard, set *Press 🌐 key to* **Do Nothing**, or pick other keys in Vflow → Settings → Shortcuts.
 
